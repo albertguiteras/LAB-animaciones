@@ -1,0 +1,152 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body div{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* EJERCICIO 1 */
+
+#ejercicio1 {
+  border: 2px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  height: 300px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  transition: all 0.5s;
+}
+
+.square:hover {
+  border-radius: 50%;
+  background-color: rgb(9, 255, 0);
+}
+
+/* EJERCICIO 2 */
+
+#ejercicio2 {
+  margin: 50px;
+  height: 200px;
+  position: relative;
+  border: 2px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  height: 300px;
+}
+
+.ball {
+  width: 100px;
+  height: 100px;
+  background-color: green;
+  border-radius: 50%;
+  position: absolute;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    top: 0px;
+  }
+  50% {
+    top: 150px;
+  }
+}
+
+/* EJERCICIO 3 */
+
+#ejercicio3{
+  margin: 50px;
+  position: relative;
+  border: 2px solid #ccc;
+  padding: 20px;
+  border-radius: 10px;
+  width: 2000px;
+  height: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#ejercicio3 .ad{  
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("img/clooney.gif");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: nespresso 2s forwards;
+  animation-delay: 1s;
+}
+
+@keyframes nespresso {
+  0% {
+    opacity: 1;
+  }
+  
+  100% {
+    opacity: 0;
+  }
+}
+
+#ejercicio3 img{
+  height: 200px;
+  width: 200px;
+  border-radius: 5px;
+  animation: logo 9s forwards;
+}
+
+@keyframes logo {
+  0% {
+    opacity: 0;
+    scale: 0.5;
+  }
+  
+  100% {
+    scale: 2.5;
+    opacity: 1;
+  }
+}
+
+#ejercicio3 .slogan {
+  position: absolute;
+  bottom: 20%;
+  right: 15%;
+  font-size: 60px;
+  font-weight: bold;
+  color: #333;
+  opacity: 0;
+  animation: slideInRight 2s forwards;
+  animation-delay: 2s; 
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(200px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
